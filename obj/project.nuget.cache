@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "RcQNjZx+ArI0sY/lR6gaaDUgqDSjm422xPw+1SN2wFtz0MKXMlBZWWZY2JNixmnTWx5XjSnlzBINs1KQ7LdBFQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ALUNO\\Desktop\\ApiBiblioteca\\ApiBiblioteca.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ALUNO\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "C:\\Users\\ALUNO\\.nuget\\packages\\microsoft.openapi\\1.2.3\\microsoft.openapi.1.2.3.nupkg.sha512",
+    "C:\\Users\\ALUNO\\.nuget\\packages\\swashbuckle.aspnetcore\\6.5.0\\swashbuckle.aspnetcore.6.5.0.nupkg.sha512",
+    "C:\\Users\\ALUNO\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.5.0\\swashbuckle.aspnetcore.swagger.6.5.0.nupkg.sha512",
+    "C:\\Users\\ALUNO\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\6.5.0\\swashbuckle.aspnetcore.swaggergen.6.5.0.nupkg.sha512",
+    "C:\\Users\\ALUNO\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\6.5.0\\swashbuckle.aspnetcore.swaggerui.6.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}
